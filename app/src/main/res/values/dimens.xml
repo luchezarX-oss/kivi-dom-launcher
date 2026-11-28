@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Входные числа геометрии. Всё остальное вычисляет Metrics:
+         ширина карточки, высота баннера и высота карточки целиком. -->
+    <dimen name="edge">54dp</dimen>
+    <dimen name="row_gap">12dp</dimen>
+    <dimen name="label_height">16dp</dimen>
+    <dimen name="card_corner">8dp</dimen>
+
+    <dimen name="top_bar_height">88dp</dimen>
+
+    <dimen name="section_title_size">15sp</dimen>
+    <dimen name="section_title_top">18dp</dimen>
+    <dimen name="section_title_bottom">10dp</dimen>
+
+    <dimen name="tab_text_size">15sp</dimen>
+    <dimen name="tab_padding_h">18dp</dimen>
+    <dimen name="tab_corner">16dp</dimen>
+    <dimen name="tab_height">36dp</dimen>
+
+    <dimen name="clock_size">20sp</dimen>
+    <dimen name="date_size">12sp</dimen>
+    <dimen name="bar_icon">32dp</dimen>
+</resources>

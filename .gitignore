@@ -1,0 +1,18 @@
+# Сборка
+build/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Локальное окружение
+local.properties
+.idea/
+*.iml
+
+# Референсы: там лежит стоковый APK (12 МБ) и скриншоты, в репозиторий не нужны
+ref/
+
+# Прочее
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+-keep class ru.kivi.dom.** { *; }
+-dontwarn org.jetbrains.annotations.**

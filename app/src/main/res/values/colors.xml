@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0A0A0C</color>
+    <color name="bg_bar">#FF101014</color>
+
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB3B3B3</color>
+    <color name="text_muted">#FF9E9E9E</color>
+
+    <color name="focus_fill">#1AFFFFFF</color>
+    <color name="focus_stroke">#FFFFFFFF</color>
+
+    <color name="tab_active_fill">#FF333333</color>
+    <color name="tab_focused_fill">#FF4D4D4D</color>
+    <color name="placeholder_fill">#1AFFFFFF</color>
+    <color name="vpn_on">#FF4CAF50</color>
+    <color name="vpn_off">#FF7A7A7A</color>
+</resources>
